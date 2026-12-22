@@ -3,6 +3,7 @@ const tech_icon_base_path = "src/assets/tech-icons"
 const tech_stack_items = [
   { label: "Python", logo_src: `${tech_icon_base_path}/python.svg` },
   { label: "C#", logo_src: `${tech_icon_base_path}/csharp.svg` },
+  { label: "Java", logo_src: `${tech_icon_base_path}/java.svg` },
   { label: "SQL", logo_src: `${tech_icon_base_path}/postgresql.svg`, bold_icon: true },
   { label: "JavaScript", logo_src: `${tech_icon_base_path}/javascript.svg` },
   { label: "TypeScript", logo_src: `${tech_icon_base_path}/typescript.svg` },
@@ -16,7 +17,6 @@ const tech_stack_items = [
   { label: "FastAPI", logo_src: `${tech_icon_base_path}/fastapi.svg` },
   { label: "LangChain", logo_src: `${tech_icon_base_path}/langchain.png` },
   { label: "LangGraph", logo_src: `${tech_icon_base_path}/langgraph.png` },
-  { label: "Hugging Face", logo_src: `${tech_icon_base_path}/huggingface.svg` },
   { label: "Redis", logo_src: `${tech_icon_base_path}/redis.svg` },
   { label: "ML Libraries", bold_icon: true, logo_svg: `
     <svg viewBox="0 0 24 24" width="100%" height="100%" role="img" aria-label="ML Libraries">

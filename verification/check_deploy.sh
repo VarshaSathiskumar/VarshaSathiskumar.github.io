@@ -120,7 +120,7 @@ else
 fi
 
 # 9. Tech stack icons reachable
-tech_icons="azure.svg csharp.svg css.svg docker.svg fastapi.svg html5.svg huggingface.svg javascript.svg kubernetes.svg langchain.png langgraph.png nodejs.svg postgresql.svg python.svg react.svg redis.svg typescript.svg"
+tech_icons="azure.svg csharp.svg css.svg docker.svg fastapi.svg html5.svg java.svg javascript.svg kubernetes.svg langchain.png langgraph.png nodejs.svg postgresql.svg python.svg react.svg redis.svg typescript.svg"
 broken_icons=""
 for icon in $tech_icons; do
   status="$(url_status "$base_url/src/assets/tech-icons/$icon")"

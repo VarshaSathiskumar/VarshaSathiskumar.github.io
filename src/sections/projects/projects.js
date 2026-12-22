@@ -42,6 +42,21 @@ const projects_content = {
     {
       category: "personal",
       number: "01",
+      color: "var(--color-metric-purple)",
+      year: "2026",
+      name: "Know Your Vote CO",
+      one_liner:
+        "A multi-agent AI web application that helps voters make informed decisions through personalized, source-backed ballot comparisons.",
+      description:
+        "Built a full-stack web application integrating AI research and comparison agents to analyze 33 ballot contests against individual voter preferences. Combined automated research, citation validation, and conversational AI to improve source-supported claims from 39.5% to 96%, with zero contradicted claims in the evaluation.",
+      key_metric: { value: "96%", label: "Source-Supported Claims" },
+      impact: { value: "2.43×", label: "Improvement Over Baseline" },
+      tech: ["Python", "FastAPI", "React", "Next.js", "TypeScript", "Anthropic Claude API", "SQLite", "Multi-Agent AI", "RAG"],
+      link: { url: "https://github.com/VarshaSathiskumar/Know-your-vote-multiagent", label: "GitHub_URL" }
+    },
+    {
+      category: "personal",
+      number: "02",
       color: "var(--color-metric-blue)",
       year: "2026",
       name: "Real-Time Analytics Monitoring Platform",
@@ -55,7 +70,7 @@ const projects_content = {
     },
     {
       category: "personal",
-      number: "02",
+      number: "03",
       color: "var(--color-metric-green)",
       year: "2026",
       name: "Outcrop Analog — Geospatial Web Platform",
@@ -69,7 +84,7 @@ const projects_content = {
     },
     {
       category: "personal",
-      number: "03",
+      number: "04",
       color: "var(--color-metric-magenta)",
       year: "2026",
       name: "CartRadar",
@@ -83,7 +98,7 @@ const projects_content = {
     },
     {
       category: "personal",
-      number: "04",
+      number: "05",
       color: "var(--color-metric-orange)",
       year: "2026",
       name: "ResolveAI",
