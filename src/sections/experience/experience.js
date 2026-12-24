@@ -24,8 +24,8 @@ const experience_content = {
       description:
         "Built a full-stack healthcare application surfacing AI-generated differential diagnoses and medical evidence, aimed at enabling earlier diagnosis.",
       accomplishments: [
-        "Engineered a RAG pipeline across 1,700+ medical papers covering 59 diseases, improving recall by 20% across 1,000 cases.",
-        "Architected a multi-agent diagnostic debate system, raising diagnostic accuracy from 68% to 85% across 800 clinical cases."
+        "Engineered a RAG pipeline across 1,700+ medical papers covering 59 diseases, improving recall by 48% across 10,000 cases.",
+        "Architected a multi-agent diagnostic debate system, raising diagnostic accuracy from 68% to 85% across 10,000 clinical cases."
       ]
     },
     {
