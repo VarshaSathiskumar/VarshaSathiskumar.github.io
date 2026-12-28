@@ -3,7 +3,6 @@ const about_content = {
   last_name: "Sathiskumar",
   title_segments: [
     "Software Engineer - Full-Stack & Backend",
-    "Enterprise B2B & SaaS",
     "Distributed Systems & AI"
   ],
   summary:
@@ -18,7 +17,7 @@ const about_content = {
     },
     {
       label: "Focus",
-      value: "Full-Stack, Distributed Systems & AI",
+      value: "Enterprise B2B & SaaS, AI-Powered Applications",
       value_style: "accent",
       description: ""
     },
