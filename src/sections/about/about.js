@@ -1,7 +1,11 @@
 const about_content = {
   first_name: "Varsha",
   last_name: "Sathiskumar",
-  title: "Software Engineer - FullStack & Backend | Enterprise B2B & SaaS | Distributed System & AI",
+  title_segments: [
+    "Software Engineer - Full-Stack & Backend",
+    "Enterprise B2B & SaaS",
+    "Distributed Systems & AI"
+  ],
   summary:
     "Full-Stack Software Engineer with 4+ years of experience building scalable enterprise B2B applications, solving complex business problems, and delivering measurable business impact.",
   stats: [
@@ -14,7 +18,7 @@ const about_content = {
     },
     {
       label: "Focus",
-      value: "Full Stack, Distributed Systems & AI",
+      value: "Full-Stack, Distributed Systems & AI",
       value_style: "accent",
       description: ""
     },
@@ -70,7 +74,11 @@ const render_about = (about_root) => {
 
           <hr class="about__name-rule">
 
-          <p class="about__title-line" data-reveal>${about_content.title}</p>
+          <p class="about__title-line" data-reveal>
+            <span class="about__title-segments">
+              ${about_content.title_segments.map((segment) => `<span class="about__title-segment">${segment}</span>`).join(" ")}
+            </span>
+          </p>
 
           <p class="about__summary" data-reveal>${about_content.summary}</p>
 

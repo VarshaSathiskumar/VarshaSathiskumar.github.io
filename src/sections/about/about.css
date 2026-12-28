@@ -75,6 +75,26 @@
   font-weight: 700;
   font-size: clamp(1.3rem, 0.9vw + 1vh, 1.6rem);
   color: var(--color-black);
+  overflow: hidden;
+}
+
+/* Separators sit in the clipped left gutter, so one never shows at the
+   start or end of a wrapped line. */
+.about__title-segments {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -0.8em;
+}
+
+.about__title-segment {
+  position: relative;
+  padding-left: 0.8em;
+}
+
+.about__title-segment::before {
+  content: "|";
+  position: absolute;
+  left: 0.25em;
 }
 
 .about__summary {
