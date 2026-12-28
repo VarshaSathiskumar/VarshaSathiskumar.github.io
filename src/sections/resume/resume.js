@@ -4,7 +4,7 @@ const resume_content = {
     { text: "The Whole", style: "black" },
     { text: "Record", style: "accent" }
   ],
-  resume_url: "src/assets/resume/resume.pdf",
+  resume_url: "src/assets/resume/resume.pdf?v=2026-12-28",
   preview_caption: "Letter · 1 Page"
 }
 
