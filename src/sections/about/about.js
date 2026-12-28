@@ -3,7 +3,8 @@ const about_content = {
   last_name: "Sathiskumar",
   title_segments: [
     "Software Engineer - Full-Stack & Backend",
-    "Distributed Systems & AI"
+    "Distributed Systems",
+    "AI"
   ],
   summary:
     "Full-Stack Software Engineer with 4+ years of experience building scalable enterprise B2B applications, solving complex business problems, and delivering measurable business impact.",
