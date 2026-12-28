@@ -1,9 +1,9 @@
 const about_content = {
   first_name: "Varsha",
   last_name: "Sathiskumar",
-  title: "Software Engineer - FullStack | Distributed System | AI agents",
+  title: "Software Engineer - FullStack & Backend | Enterprise B2B & SaaS | Distributed System & AI",
   summary:
-    "Full-Stack Software Engineer with 4+ years of experience building scalable enterprise web applications, owning end-to-end features, developing REST APIs, and modernizing backend services using microservices and cloud technologies.",
+    "Full-Stack Software Engineer with 4+ years of experience building scalable enterprise B2B applications, solving complex business problems, and delivering measurable business impact.",
   stats: [
     {
       label: "Experience",
@@ -14,7 +14,7 @@ const about_content = {
     },
     {
       label: "Focus",
-      value: "Full Stack, Distributed Systems, AI agents",
+      value: "Full Stack, Distributed Systems & AI",
       value_style: "accent",
       description: ""
     },
